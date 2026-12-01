@@ -1,7 +1,7 @@
 {
   "source": "https://straitly.ai/llm-api-price-index",
   "catalog": "https://straitly.ai/api/catalog",
-  "updated_at_utc": "2026-11-29T21:19:29Z",
+  "updated_at_utc": "2026-12-01T03:54:36Z",
   "model_count": 172,
   "models": [
     {
@@ -853,10 +853,10 @@
       "released": "2026-05-27",
       "straitly_input_per_1m_usd": 6,
       "straitly_output_per_1m_usd": 30,
-      "list_input_per_1m_usd": 10,
-      "list_output_per_1m_usd": 50,
+      "list_input_per_1m_usd": null,
+      "list_output_per_1m_usd": null,
       "url": "https://straitly.ai/models/claude-opus-4.8-fast",
-      "list_basis": "official"
+      "list_basis": ""
     },
     {
       "key": "anthropic/claude-opus-4.8",
@@ -1637,10 +1637,10 @@
       "released": "2025-09-29",
       "straitly_input_per_1m_usd": 1.8,
       "straitly_output_per_1m_usd": 9,
-      "list_input_per_1m_usd": 3,
-      "list_output_per_1m_usd": 15,
+      "list_input_per_1m_usd": null,
+      "list_output_per_1m_usd": null,
       "url": "https://straitly.ai/models/claude-sonnet-4.5",
-      "list_basis": "official"
+      "list_basis": ""
     },
     {
       "key": "qwen/qwen3-vl-235b-a22b-instruct",

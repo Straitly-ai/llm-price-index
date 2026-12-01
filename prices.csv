@@ -59,7 +59,7 @@ nvidia/nemotron-3-ultra-550b-a55b,Nemotron 3 Ultra,NVIDIA,350000,2026-06-04,0.3,
 qwen/qwen3.7-plus,Qwen3.7 Plus,Qwen,1000000,2026-06-03,0.27462,1.095495,0.276,1.101,https://straitly.ai/models/qwen/qwen3.7-plus,list
 minimax/minimax-m3,MiniMax M3,MiniMax,1048576,2026-05-31,0.168,0.66,0.28,1.1,https://straitly.ai/models/minimax/minimax-m3,list
 stepfun/step-3.7-flash,Step 3.7 Flash,StepFun,262144,2026-05-28,0.12,0.69,0.2,1.15,https://straitly.ai/models/stepfun/step-3.7-flash,list
-anthropic/claude-opus-4.8-fast,Claude Opus 4.8 Fast,Anthropic,1000000,2026-05-27,6,30,10,50,https://straitly.ai/models/claude-opus-4.8-fast,official
+anthropic/claude-opus-4.8-fast,Claude Opus 4.8 Fast,Anthropic,1000000,2026-05-27,6,30,,,https://straitly.ai/models/claude-opus-4.8-fast,
 anthropic/claude-opus-4.8,Claude Opus 4.8,Anthropic,1000000,2026-05-27,3,15,5,25,https://straitly.ai/models/anthropic/claude-opus-4.8,list
 qwen/qwen3.7-max,Qwen3.7 Max,Qwen,1000000,2026-05-21,0.75,2.25,1.25,3.75,https://straitly.ai/models/qwen/qwen3.7-max,list
 grok-build-0.1,Grok Build 0.1,xAI,256000,2026-05-20,0.6,1.2,1,2,https://straitly.ai/models/grok-build-0.1,list
@@ -115,7 +115,7 @@ openai/gpt-oss-safeguard-20b,gpt-oss-safeguard-20b,OpenAI,131072,2025-10-29,0.04
 minimax/minimax-m2,MiniMax M2,MiniMax,204800,2025-10-23,0.18,0.72,0.3,1.2,https://straitly.ai/models/minimax/minimax-m2,list
 anthropic/claude-haiku-4.5,Claude Haiku 4.5,Anthropic,200000,2025-10-15,0.6,3,1,5,https://straitly.ai/models/claude-haiku-4.5,official
 z-ai/glm-4.6,GLM-4.6,Z.ai,202752,2025-09-30,0.3,1.2,0.5,2,https://straitly.ai/models/z-ai/glm-4.6,list
-anthropic/claude-sonnet-4.5,Claude Sonnet 4.5,Anthropic,200000,2025-09-29,1.8,9,3,15,https://straitly.ai/models/claude-sonnet-4.5,official
+anthropic/claude-sonnet-4.5,Claude Sonnet 4.5,Anthropic,200000,2025-09-29,1.8,9,,,https://straitly.ai/models/claude-sonnet-4.5,
 qwen/qwen3-vl-235b-a22b-instruct,Qwen3 VL 235B A22B,Qwen,262144,2025-09-23,0.12,0.528,0.2,0.88,https://straitly.ai/models/qwen/qwen3-vl-235b-a22b-instruct,list
 qwen/qwen3-next-80b-a3b-instruct,Qwen3 Next 80B A3B,Qwen,262144,2025-09-11,0.054,0.66,0.09,1.1,https://straitly.ai/models/qwen/qwen3-next-80b-a3b-instruct,list
 moonshotai/kimi-k2-0905,Kimi K2 0905,Moonshot,262144,2025-09-04,0.36,1.5,,,https://straitly.ai/models/moonshotai/kimi-k2-0905,
