@@ -19,7 +19,7 @@ openai/gpt-6-astra,GPT-6 Astra,OpenAI,1050000,2026-09-04,6,30,10,50,https://stra
 qwen/qwen3.8-max,Qwen3.8 Max,Qwen,1000000,2026-09-03,0.99,2.9706,1.65,4.951,https://straitly.ai/models/qwen/qwen3.8-max,list
 meta-llama/muse-spark-1.3-contributor,Muse Spark 1.3 Contributor,Meta,1048576,2026-09-02,0.06,0.12,0.1,0.2,https://straitly.ai/models/meta-llama/muse-spark-1.3-contributor,official
 meta-llama/muse-spark-1.3,Muse Spark 1.3,Meta,1048576,2026-09-02,0.75,2.55,1.25,4.25,https://straitly.ai/models/meta-llama/muse-spark-1.3,list
-google/gemini-3.8-flash,Gemini 3.8 Flash,Google,1048576,2026-09-02,0.45,2.25,0.75,3.75,https://straitly.ai/models/gemini-3.8-flash,list
+google/gemini-3.8-flash,Gemini 3.8 Flash,Google,1048576,2026-09-02,0.315,1.575,0.75,3.75,https://straitly.ai/models/gemini-3.8-flash,list
 anthropic/claude-fable-5.1,Claude Fable 5.1,Anthropic,1000000,2026-09-01,6,30,10,50,https://straitly.ai/models/claude-fable-5.1,list
 z-ai/glm-5.3-flash,GLM-5.3-Flash,Z.ai,1048576,2026-08-26,0.03825,0.1275,0.075,0.25,https://straitly.ai/models/z-ai/glm-5.3-flash,list
 qwen/qwen3.8-flash,Qwen3.8 Flash,Qwen,1000000,2026-08-26,0.0678,0.2292,0.113,0.382,https://straitly.ai/models/qwen/qwen3.8-flash,list
@@ -166,8 +166,8 @@ gpt-6.2-sol,OpenAI: GPT-6.2 Sol,OpenAI,1050000,,1.2,6,,,https://straitly.ai/mode
 gpt-6.2-astra,GPT-6.2 Astra,OpenAI,1050000,,4.8,24,,,https://straitly.ai/models/gpt-6.2-astra,
 gpt-6.1-terra,GPT-6.1 Terra,OpenAI,1050000,,0.6,3,,,https://straitly.ai/models/gpt-6.1-terra,
 gemma-3-4b,Gemma 3 4B IT,Google,131072,,0.024,0.048,0.04,0.08,https://straitly.ai/models/gemma-3-4b,list
-gemini-4-hydrogen,Gemini 4 Hydrogen,Google,1048576,,1.5,7.5,,,https://straitly.ai/models/gemini-4-hydrogen,
-gemini-4-carbon,gemini-4-carbon,Google,1048576,,2,10,,,https://straitly.ai/models/gemini-4-carbon,
+gemini-4-hydrogen,Gemini 4 Hydrogen,Google,1048576,,0.825,4.125,,,https://straitly.ai/models/gemini-4-hydrogen,
+gemini-4-carbon,gemini-4-carbon,Google,1048576,,1.6,8,,,https://straitly.ai/models/gemini-4-carbon,
 deepseek/deepseek-v4-1-flash-uncensored,Uncensored DeepSeek V4.1 Flash (third-party build),DeepSeek,1000000,,0.1708,0.6831,,,https://straitly.ai/models/deepseek/deepseek-v4-1-flash-uncensored,
 claude-sonnet-5-fast,Claude Sonnet 5 Fast,Anthropic,1000000,,1.2,6,2,10,https://straitly.ai/models/claude-sonnet-5-fast,list
 claude-fable-5-fast,Claude Fable 5 Fast,Anthropic,1000000,,6,30,10,50,https://straitly.ai/models/claude-fable-5-fast,list

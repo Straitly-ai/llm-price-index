@@ -2,7 +2,7 @@
 
 Machine-readable LLM token pricing across **172 models**, automatically refreshed daily from [Straitly](https://straitly.ai/llm-api-price-index).
 
-- Updated: `2026-12-01T03:54:36Z`
+- Updated: `2026-12-02T11:50:37Z`
 - JSON feed: [`prices.json`](prices.json) (raw: `https://raw.githubusercontent.com/Straitly-ai/llm-price-index/main/prices.json`)
 - CSV feed: [`prices.csv`](prices.csv)
 - Hugging Face: [Straitly-ai/llm-api-prices](https://huggingface.co/datasets/Straitly-ai/llm-api-prices)
@@ -33,7 +33,7 @@ Machine-readable LLM token pricing across **172 models**, automatically refreshe
 | [Qwen3.8 Max](https://straitly.ai/models/qwen/qwen3.8-max) | Qwen | 1000K | $0.99 / $2.97 | $1.65 / $4.95 |
 | [Muse Spark 1.3 Contributor](https://straitly.ai/models/meta-llama/muse-spark-1.3-contributor) | Meta | 1048K | $0.06 / $0.12 | $0.10 / $0.20 |
 | [Muse Spark 1.3](https://straitly.ai/models/meta-llama/muse-spark-1.3) | Meta | 1048K | $0.75 / $2.55 | $1.25 / $4.25 |
-| [Gemini 3.8 Flash](https://straitly.ai/models/gemini-3.8-flash) | Google | 1048K | $0.45 / $2.25 | $0.75 / $3.75 |
+| [Gemini 3.8 Flash](https://straitly.ai/models/gemini-3.8-flash) | Google | 1048K | $0.32 / $1.57 | $0.75 / $3.75 |
 | [Claude Fable 5.1](https://straitly.ai/models/claude-fable-5.1) | Anthropic | 1000K | $6.00 / $30.00 | $10.00 / $50.00 |
 | [GLM-5.3-Flash](https://straitly.ai/models/z-ai/glm-5.3-flash) | Z.ai | 1048K | $0.0382 / $0.13 | $0.075 / $0.25 |
 | [Qwen3.8 Flash](https://straitly.ai/models/qwen/qwen3.8-flash) | Qwen | 1000K | $0.0678 / $0.23 | $0.11 / $0.38 |
