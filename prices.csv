@@ -6,31 +6,31 @@ meta/muse-wonder,Muse Wonder,Meta,1048576,2026-10-12,2.4,12,4,20,https://straitl
 claude-haiku-5.5,Claude Haiku 5.5,Anthropic,1000000,2026-10-07,0.06,0.3,0.1,0.5,https://straitly.ai/models/claude-haiku-5-5,official
 openai/gpt-6.1-sol,GPT-6.1 Sol,OpenAI,1050000,2026-09-29,1.2,6,2,10,https://straitly.ai/models/gpt-6.1-sol,list
 claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,1000000,2026-09-28,1.2,6,2,10,https://straitly.ai/models/claude-sonnet-5-5,official
-glm-5.3-prime,GLM 5.3 Prime,Z.ai,1000000,2026-09-23,1.86666,5.86668,,,https://straitly.ai/models/z-ai/glm-5.3-prime,
+glm-5.3-prime,GLM 5.3 Prime,Z.ai,1000000,2026-09-23,1.8667,5.8667,,,https://straitly.ai/models/z-ai/glm-5.3-prime,
 aion-labs/aion-3.5-mini,Aion 3.5 Mini,Aion Labs,262144,2026-09-23,0.42,0.84,0.7,1.4,https://straitly.ai/models/aion-labs/aion-3.5-mini,official
 aion-labs/aion-3.5,Aion 3.5,Aion Labs,262144,2026-09-23,1.8,3.6,3,6,https://straitly.ai/models/aion-labs/aion-3.5,official
 openai/gpt-6-sol,GPT-6 Sol,OpenAI,1050000,2026-09-22,1.2,6,2,10,https://straitly.ai/models/gpt-6-sol,list
 openai/gpt-6-luna,GPT-6 Luna,OpenAI,1050000,2026-09-22,0.06,0.3,0.1,0.5,https://straitly.ai/models/gpt-6-luna,list
 anthropic/claude-opus-5-5,Claude Opus 5.5,Anthropic,1000000,2026-09-22,2.4,12,4,20,https://straitly.ai/models/claude-opus-5-5,official
-xiaomi/mimo-v2.6-pro,MiMo V2.6 Pro,Xiaomi,1048576,2026-09-21,0.29885,0.60465,0.43,0.87,https://straitly.ai/models/xiaomi/mimo-v2.6-pro,list
+xiaomi/mimo-v2.6-pro,MiMo V2.6 Pro,Xiaomi,1048576,2026-09-21,0.2989,0.6047,0.43,0.87,https://straitly.ai/models/xiaomi/mimo-v2.6-pro,list
 x-ai/grok-4.7,Grok 4.7,xAI,524288,2026-09-21,1.2,3.6,2,6,https://straitly.ai/models/grok-4.7,list
-deepseek/deepseek-v4-1-flash,DeepSeek V4.1 Flash,DeepSeek,1048576,2026-09-10,0.038169,0.152946,0.141,0.565,https://straitly.ai/models/deepseek/deepseek-v4-1-flash,list
+deepseek/deepseek-v4-1-flash,DeepSeek V4.1 Flash,DeepSeek,1048576,2026-09-10,0.0382,0.1529,0.141,0.565,https://straitly.ai/models/deepseek/deepseek-v4-1-flash,list
 openai/gpt-6-astra,GPT-6 Astra,OpenAI,1050000,2026-09-04,6,30,10,50,https://straitly.ai/models/gpt-6-astra,list
 qwen/qwen3.8-max,Qwen3.8 Max,Qwen,1000000,2026-09-03,0.99,2.9706,1.65,4.951,https://straitly.ai/models/qwen/qwen3.8-max,list
 meta-llama/muse-spark-1.3-contributor,Muse Spark 1.3 Contributor,Meta,1048576,2026-09-02,0.06,0.12,0.1,0.2,https://straitly.ai/models/meta-llama/muse-spark-1.3-contributor,official
 meta-llama/muse-spark-1.3,Muse Spark 1.3,Meta,1048576,2026-09-02,0.75,2.55,1.25,4.25,https://straitly.ai/models/meta-llama/muse-spark-1.3,list
 google/gemini-3.8-flash,Gemini 3.8 Flash,Google,1048576,2026-09-02,0.315,1.575,0.75,3.75,https://straitly.ai/models/gemini-3.8-flash,list
 anthropic/claude-fable-5.1,Claude Fable 5.1,Anthropic,1000000,2026-09-01,6,30,10,50,https://straitly.ai/models/claude-fable-5.1,list
-z-ai/glm-5.3-flash,GLM-5.3-Flash,Z.ai,1048576,2026-08-26,0.03825,0.1275,0.075,0.25,https://straitly.ai/models/z-ai/glm-5.3-flash,list
+z-ai/glm-5.3-flash,GLM-5.3-Flash,Z.ai,1048576,2026-08-26,0.0383,0.1275,0.075,0.25,https://straitly.ai/models/z-ai/glm-5.3-flash,list
 qwen/qwen3.8-flash,Qwen3.8 Flash,Qwen,1000000,2026-08-26,0.0678,0.2292,0.113,0.382,https://straitly.ai/models/qwen/qwen3.8-flash,list
 meta-llama/muse-spark-1.2-contributor,Muse Spark 1.2 Contributor,Meta,1048576,2026-08-21,0.06,0.12,0.1,0.2,https://straitly.ai/models/meta-llama/muse-spark-1.2-contributor,list
-z-ai/glm-5.3,GLM-5.3,Z.ai,1048576,2026-08-18,0.41598,1.3866,0.9,3,https://straitly.ai/models/z-ai/glm-5.3,list
-qwen/qwen3.8-27b,Qwen3.8 27B,Qwen,1000000,2026-08-14,0.123186,0.8799,0.42,3,https://straitly.ai/models/qwen/qwen3.8-27b,list
+z-ai/glm-5.3,GLM-5.3,Z.ai,1048576,2026-08-18,0.416,1.3866,0.9,3,https://straitly.ai/models/z-ai/glm-5.3,list
+qwen/qwen3.8-27b,Qwen3.8 27B,Qwen,1000000,2026-08-14,0.1232,0.8799,0.42,3,https://straitly.ai/models/qwen/qwen3.8-27b,list
 google/gemini-3.7-flash,Gemini 3.7 Flash,Google,1048576,2026-08-13,0.45,2.25,0.75,3.75,https://straitly.ai/models/google/gemini-3.7-flash,list
 x-ai/grok-4.6,Grok 4.6,xAI,500000,2026-08-12,1.2,3.6,2,6,https://straitly.ai/models/x-ai/grok-4.6,list
-qwen3.8-2.4t-a95b,Qwen3.8 2.4T A95B,Qwen,1048576,2026-08-12,1.33332,4.00002,2,6,https://straitly.ai/models/qwen/qwen3.8-2.4t-a95b,official
+qwen3.8-2.4t-a95b,Qwen3.8 2.4T A95B,Qwen,1048576,2026-08-12,1.3333,4,2,6,https://straitly.ai/models/qwen/qwen3.8-2.4t-a95b,official
 deepseek/deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,DeepSeek,1048576,2026-08-12,0.792,2.376,1.32,3.96,https://straitly.ai/models/deepseek/deepseek-v4-pro-0813,list
-nvidia/nemotron-lightning-3.5-30b,Nemotron Lightning 3.5 30B A3B,NVIDIA,1048576,2026-08-11,0.02366,0.09464,,,https://straitly.ai/models/nvidia/nemotron-lightning-3.5-30b,
+nvidia/nemotron-lightning-3.5-30b,Nemotron Lightning 3.5 30B A3B,NVIDIA,1048576,2026-08-11,0.0237,0.0946,,,https://straitly.ai/models/nvidia/nemotron-lightning-3.5-30b,
 meta/muse-glimmer-30b,Muse Glimmer 30B,Meta,131072,2026-08-09,0.21,0.9,,,https://straitly.ai/models/meta/muse-glimmer-30b,
 meta-llama/muse-spark-1.2,Muse Spark 1.2,Meta,1048576,2026-08-05,0.75,2.55,1.25,4.25,https://straitly.ai/models/meta-llama/muse-spark-1.2,official
 deepseek/deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,DeepSeek,1048576,2026-07-31,0.0456,0.0918,0.076,0.153,https://straitly.ai/models/deepseek/deepseek-v4-flash-0731,list
@@ -40,7 +40,7 @@ anthropic/claude-opus-5,Claude Opus 5,Anthropic,1000000,2026-07-24,3,15,5,25,htt
 google/gemini-3.6-flash,Gemini 3.6 Flash,Google,1048576,2026-07-21,0.45,2.25,0.75,3.75,https://straitly.ai/models/gemini-3.6-flash,list
 google/gemini-3.5-flash-lite,Gemini 3.5 Flash Lite,Google,1048576,2026-07-21,0.18,1.5,0.3,2.5,https://straitly.ai/models/google/gemini-3.5-flash-lite,list
 thinkingmachines/inkling,Inkling,Thinking Machines,1048576,2026-07-17,0.72,3,,,https://straitly.ai/models/thinkingmachines/inkling,
-moonshotai/kimi-k3,Kimi K3,Moonshot,1048576,2026-07-16,1.529972,7.64878,2.827,14.133,https://straitly.ai/models/moonshotai/kimi-k3,list
+moonshotai/kimi-k3,Kimi K3,Moonshot,1048576,2026-07-16,1.53,7.6488,2.827,14.133,https://straitly.ai/models/moonshotai/kimi-k3,list
 meta-llama/muse-spark-1.1,Muse Spark 1.1,Meta,1048576,2026-07-16,0.75,2.55,1.25,4.25,https://straitly.ai/models/meta-llama/muse-spark-1.1,list
 openai/gpt-5.6-terra-pro,GPT-5.6 Terra Pro,OpenAI,1050000,2026-07-09,1.2,7.2,2,12,https://straitly.ai/models/openai/gpt-5.6-terra-pro,list
 openai/gpt-5.6-terra,GPT-5.6 Terra,OpenAI,1050000,2026-07-09,1.2,7.2,2,12,https://straitly.ai/models/gpt-5.6-terra,list
@@ -56,7 +56,7 @@ z-ai/glm-5.2,GLM-5.2,Z.ai,1048576,2026-06-16,0.45,1.44,0.75,2.4,https://straitly
 moonshotai/kimi-k2.7-code,Kimi K2.7 Code,Moonshot,262144,2026-06-12,0.408,2.04,0.95,4,https://straitly.ai/models/moonshotai/kimi-k2.7-code,official
 anthropic/claude-fable-5,Claude Fable 5,Anthropic,1000000,2026-06-09,6,30,10,50,https://straitly.ai/models/claude-fable-5,list
 nvidia/nemotron-3-ultra-550b-a55b,Nemotron 3 Ultra,NVIDIA,350000,2026-06-04,0.3,1.32,0.5,2.2,https://straitly.ai/models/nvidia/nemotron-3-ultra-550b-a55b,list
-qwen/qwen3.7-plus,Qwen3.7 Plus,Qwen,1000000,2026-06-03,0.27462,1.095495,0.276,1.101,https://straitly.ai/models/qwen/qwen3.7-plus,list
+qwen/qwen3.7-plus,Qwen3.7 Plus,Qwen,1000000,2026-06-03,0.2746,1.0955,0.276,1.101,https://straitly.ai/models/qwen/qwen3.7-plus,list
 minimax/minimax-m3,MiniMax M3,MiniMax,1048576,2026-05-31,0.168,0.66,0.28,1.1,https://straitly.ai/models/minimax/minimax-m3,list
 stepfun/step-3.7-flash,Step 3.7 Flash,StepFun,262144,2026-05-28,0.12,0.69,0.2,1.15,https://straitly.ai/models/stepfun/step-3.7-flash,list
 anthropic/claude-opus-4.8-fast,Claude Opus 4.8 Fast,Anthropic,1000000,2026-05-27,6,30,,,https://straitly.ai/models/claude-opus-4.8-fast,
@@ -72,11 +72,11 @@ openai/gpt-5.5,GPT 5.5,OpenAI,272000,2026-04-24,3,18,5,30,https://straitly.ai/mo
 deepseek/deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,1048576,2026-04-24,0.78,1.56,1.3,2.6,https://straitly.ai/models/deepseek/deepseek-v4-pro,list
 deepseek/deepseek-v4-flash,DeepSeek V4 Flash 0423,DeepSeek,1048576,2026-04-24,0.0456,0.0918,0.076,0.153,https://straitly.ai/models/deepseek/deepseek-v4-flash,list
 xiaomi/mimo-v2.5-pro,MiMo V2.5 Pro,Xiaomi,1048576,2026-04-22,0.3132,0.6264,0.522,1.044,https://straitly.ai/models/xiaomi/mimo-v2.5-pro,list
-xiaomi/mimo-v2.5,MiMo V2.5,Xiaomi,1048576,2026-04-22,0.12516,0.25032,0.168,0.336,https://straitly.ai/models/xiaomi/mimo-v2.5,list
+xiaomi/mimo-v2.5,MiMo V2.5,Xiaomi,1048576,2026-04-22,0.1252,0.2503,0.168,0.336,https://straitly.ai/models/xiaomi/mimo-v2.5,list
 moonshotai/kimi-k2.6,Kimi K2.6,Moonshot,262144,2026-04-20,0.36,1.83,0.6,3.05,https://straitly.ai/models/moonshotai/kimi-k2.6,list
 anthropic/claude-opus-4.7,Claude Opus 4.7,Anthropic,1000000,2026-04-16,3,15,5,25,https://straitly.ai/models/claude-opus-4.7,official
 z-ai/glm-5.1,GLM-5.1,Z.ai,204800,2026-04-07,0.495,1.9806,0.825,3.301,https://straitly.ai/models/z-ai/glm-5.1,list
-google/gemma-4-26b-a4b-it,Gemma 4 26B A4B,Google,262144,2026-04-03,0.036743,0.178466,0.07,0.34,https://straitly.ai/models/google/gemma-4-26b-a4b-it,list
+google/gemma-4-26b-a4b-it,Gemma 4 26B A4B,Google,262144,2026-04-03,0.0367,0.1785,0.07,0.34,https://straitly.ai/models/google/gemma-4-26b-a4b-it,list
 google/gemma-4-31b-it,Gemma 4 31B,Google,262144,2026-04-02,0.078,0.228,0.13,0.38,https://straitly.ai/models/google/gemma-4-31b-it,list
 z-ai/glm-5v-turbo,GLM 5V Turbo,Z.ai,131072,2026-04-01,0.72,2.4,1.2,4,https://straitly.ai/models/z-ai/glm-5v-turbo,list
 x-ai/grok-4.20,Grok 4.20,xAI,2000000,2026-03-31,0.75,1.5,1.25,2.5,https://straitly.ai/models/x-ai/grok-4.20,official
@@ -141,13 +141,13 @@ google/gemma-3-12b-it,Gemma 3 12B,Google,128000,2025-03-13,0.03,0.09,,,https://s
 google/gemma-3-27b-it,Gemma 3 27B,Google,131072,2025-03-12,0.048,0.096,,,https://straitly.ai/models/google/gemma-3-27b-it,
 deepseek/deepseek-r1,DeepSeek R1,DeepSeek,128000,2025-01-20,0.81,3.24,1.35,5.4,https://straitly.ai/models/deepseek/deepseek-r1,list
 meta-llama/llama-3.3-70b-instruct,Llama 3.3 70B Instruct,Meta,131072,2024-12-06,0.06,0.192,0.1,0.32,https://straitly.ai/models/meta-llama/llama-3.3-70b-instruct,list
-meta-llama/llama-3.2-3b-instruct,Llama 3.2 3B Instruct,Meta,80000,2024-09-25,0.03054,0.201,0.0509,0.335,https://straitly.ai/models/meta-llama/llama-3.2-3b-instruct,list
+meta-llama/llama-3.2-3b-instruct,Llama 3.2 3B Instruct,Meta,80000,2024-09-25,0.0305,0.201,0.0509,0.335,https://straitly.ai/models/meta-llama/llama-3.2-3b-instruct,list
 openai/gpt-4o-mini,GPT 4o Mini,OpenAI,128000,2024-07-18,0.09,0.36,0.15,0.6,https://straitly.ai/models/openai/gpt-4o-mini,list
 openai/gpt-4o,GPT 4o,OpenAI,128000,2024-05-13,1.5,6,2.5,10,https://straitly.ai/models/openai/gpt-4o,list
 qwen4-max,Qwen: Qwen4 Max,Qwen,1000000,,1.5,4.5,,,https://straitly.ai/models/qwen4-max,
 qwen/qwen3.5-plus,Qwen3.5 Plus,Qwen,1000000,,0.069,0.4128,0.115,0.688,https://straitly.ai/models/qwen/qwen3.5-plus,list
 qwen/qwen3.5-flash,Qwen3.5 Flash,Qwen,1000000,,0.0174,0.1722,0.029,0.287,https://straitly.ai/models/qwen/qwen3.5-flash,list
-qwen/qwen3-30b,Qwen3 30B,Qwen,40960,,0.03054,0.201,0.0509,0.335,https://straitly.ai/models/qwen/qwen3-30b,list
+qwen/qwen3-30b,Qwen3 30B,Qwen,40960,,0.0305,0.201,0.0509,0.335,https://straitly.ai/models/qwen/qwen3-30b,list
 particle-ai/particle-1,particle-1,Particle AI,1048576,,0.15,1,,,https://straitly.ai/models/particle-ai/particle-1,
 muse-ember,muse-ember,Meta,1048576,,0.1,0.5,,,https://straitly.ai/models/muse-ember,
 mistralai/mistral-large-3,Mistral Large 3,Mistral,256000,,0.3,0.9,0.5,1.5,https://straitly.ai/models/mistralai/mistral-large-3,list
