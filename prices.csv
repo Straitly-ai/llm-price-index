@@ -135,12 +135,12 @@ qwen/qwen3-235b-a22b-2507,Qwen3 235B A22B Instruct 2507,Qwen,262144,2025-07-21,0
 mistralai/mistral-small-3.2-24b-instruct,Mistral Small,Mistral,128000,2025-06-20,0.06,0.16,0.075,0.2,https://straitly.ai/models/mistralai/mistral-small-3.2-24b-instruct,list
 google/gemini-2.5-flash,Gemini 2.5 Flash,Google,1048576,2025-06-17,0.2685,2.2375,0.3,2.5,https://straitly.ai/models/google/gemini-2.5-flash,list
 gemini-2.5-pro,Gemini 2.5 Pro,Google,1048576,2025-06-17,1,8,1.25,10,https://straitly.ai/models/gemini-2.5-pro,list
-qwen/qwen3-32b,Qwen3 32B,Qwen,40960,2025-04-28,0.112,0.456,,,https://straitly.ai/models/qwen/qwen3-32b,
+qwen/qwen3-32b,Qwen3 32B,Qwen,40960,2025-04-28,0.112,0.32,,,https://straitly.ai/models/qwen/qwen3-32b,
 openai/gpt-4.1-nano,GPT-4.1 Nano,OpenAI,1047576,2025-04-14,0.08,0.32,,,https://straitly.ai/models/openai/gpt-4.1-nano,
 google/gemma-3-12b-it,Gemma 3 12B,Google,128000,2025-03-13,0.04,0.12,,,https://straitly.ai/models/google/gemma-3-12b-it,
 google/gemma-3-27b-it,Gemma 3 27B,Google,131072,2025-03-12,0.064,0.128,,,https://straitly.ai/models/google/gemma-3-27b-it,
 deepseek/deepseek-r1,DeepSeek R1,DeepSeek,128000,2025-01-20,1.08,4.32,1.35,5.4,https://straitly.ai/models/deepseek/deepseek-r1,list
-meta-llama/llama-3.3-70b-instruct,Llama 3.3 70B Instruct,Meta,131072,2024-12-06,0.16,0.416,0.2,0.52,https://straitly.ai/models/meta-llama/llama-3.3-70b-instruct,list
+meta-llama/llama-3.3-70b-instruct,Llama 3.3 70B Instruct,Meta,131072,2024-12-06,0.472,0.632,0.59,0.79,https://straitly.ai/models/meta-llama/llama-3.3-70b-instruct,list
 meta-llama/llama-3.2-3b-instruct,Llama 3.2 3B Instruct,Meta,80000,2024-09-25,0.04072,0.268,0.0509,0.335,https://straitly.ai/models/meta-llama/llama-3.2-3b-instruct,list
 openai/gpt-4o-mini,GPT 4o Mini,OpenAI,128000,2024-07-18,0.12,0.48,0.15,0.6,https://straitly.ai/models/openai/gpt-4o-mini,list
 openai/gpt-4o,GPT 4o,OpenAI,128000,2024-05-13,2,8,2.5,10,https://straitly.ai/models/openai/gpt-4o,list
