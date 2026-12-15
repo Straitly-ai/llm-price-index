@@ -2,7 +2,7 @@
 
 Machine-readable LLM token pricing across **172 models**, automatically refreshed daily from [Straitly](https://straitly.ai/llm-api-price-index).
 
-- Updated: `2026-12-14T04:25:31Z`
+- Updated: `2026-12-15T10:51:02Z`
 - JSON feed: [`prices.json`](prices.json) (raw: `https://raw.githubusercontent.com/Straitly-ai/llm-price-index/main/prices.json`)
 - CSV feed: [`prices.csv`](prices.csv)
 - Hugging Face: [Straitly-ai/llm-api-prices](https://huggingface.co/datasets/Straitly-ai/llm-api-prices)
@@ -45,7 +45,7 @@ Machine-readable LLM token pricing across **172 models**, automatically refreshe
 | [Qwen3.8 2.4T A95B](https://straitly.ai/models/qwen/qwen3.8-2.4t-a95b) | Qwen | 1048K | $1.60 / $4.80 | $2.00 / $6.00 |
 | [DeepSeek V4 Pro 0813](https://straitly.ai/models/deepseek/deepseek-v4-pro-0813) | DeepSeek | 1048K | $1.06 / $3.17 | $1.32 / $3.96 |
 | [Nemotron Lightning 3.5 30B A3B](https://straitly.ai/models/nvidia/nemotron-lightning-3.5-30b) | NVIDIA | 1048K | $0.0237 / $0.0946 | - |
-| [Muse Glimmer 30B](https://straitly.ai/models/meta/muse-glimmer-30b) | Meta | 131K | $0.21 / $0.90 | - |
+| [Muse Glimmer 30B](https://straitly.ai/models/meta/muse-glimmer-30b) | Meta | 131K | $0.28 / $1.20 | - |
 | [Muse Spark 1.2](https://straitly.ai/models/meta-llama/muse-spark-1.2) | Meta | 1048K | $1.00 / $3.40 | $1.25 / $4.25 |
 | [DeepSeek V4 Flash 0731](https://straitly.ai/models/deepseek/deepseek-v4-flash-0731) | DeepSeek | 1048K | $0.12 / $0.48 | $0.15 / $0.60 |
 | [Qwen3.7 Flash](https://straitly.ai/models/qwen/qwen3.7-flash) | Qwen | 1000K | $0.024 / $0.10 | $0.028 / $0.11 |
