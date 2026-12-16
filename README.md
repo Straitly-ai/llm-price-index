@@ -2,7 +2,7 @@
 
 Machine-readable LLM token pricing across **172 models**, automatically refreshed daily from [Straitly](https://straitly.ai/llm-api-price-index).
 
-- Updated: `2026-12-16T06:35:24Z`
+- Updated: `2026-12-16T21:46:20Z`
 - JSON feed: [`prices.json`](prices.json) (raw: `https://raw.githubusercontent.com/Straitly-ai/llm-price-index/main/prices.json`)
 - CSV feed: [`prices.csv`](prices.csv)
 - Hugging Face: [Straitly-ai/llm-api-prices](https://huggingface.co/datasets/Straitly-ai/llm-api-prices)
@@ -15,7 +15,7 @@ Machine-readable LLM token pricing across **172 models**, automatically refreshe
 | :--- | :--- | --: | --: | --: |
 | [Claude Fable 5.2](https://straitly.ai/models/claude-fable-5.2) | Anthropic | 1000K | $6.40 / $32.00 | $8.00 / $40.00 |
 | [DeepSeek V4.1 Flash 1017](https://straitly.ai/models/deepseek/deepseek-v4-1-flash-1017) | DeepSeek | 1048K | $0.12 / $0.48 | $0.15 / $0.60 |
-| [Gemini 4 Argon](https://straitly.ai/models/gemini-4-argon) | Google | 1048K | $3.20 / $16.00 | $4.00 / $20.00 |
+| [Gemini 4 Carbon](https://straitly.ai/models/gemini-4-argon) | Google | 1048K | $3.20 / $16.00 | $4.00 / $20.00 |
 | [Muse Wonder](https://straitly.ai/models/muse-wonder) | Meta | 1048K | $3.20 / $16.00 | $4.00 / $20.00 |
 | [Claude Haiku 5.5](https://straitly.ai/models/claude-haiku-5-5) | Anthropic | 1000K | $0.08 / $0.40 | $0.10 / $0.50 |
 | [GPT-6.1 Sol](https://straitly.ai/models/gpt-6.1-sol) | OpenAI | 1050K | $1.60 / $8.00 | $2.00 / $10.00 |
