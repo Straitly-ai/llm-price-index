@@ -108,7 +108,7 @@ nvidia/nemotron-3-nano-30b-a3b,Nemotron 3 Nano 30B A3B,NVIDIA,350000,2025-12-14,
 openai/gpt-5.2,GPT 5.2,OpenAI,400000,2025-12-10,1.4,11.2,1.75,14,https://straitly.ai/models/openai/gpt-5.2,list
 amazon/nova-2-lite,Amazon Nova 2 Lite,Amazon,1000000,2025-12-02,0.264,2.2,0.33,2.75,https://straitly.ai/models/amazon/nova-2-lite,official
 mistralai/mistral-large-2512,Mistral Large 3 2512,Mistral,256000,2025-12-01,0.4,1.2,0.5,1.5,https://straitly.ai/models/mistralai/mistral-large-2512,official
-deepseek/deepseek-v3.2,DeepSeek V3.2,DeepSeek,163840,2025-12-01,0.208,0.64,0.26,0.8,https://straitly.ai/models/deepseek/deepseek-v3.2,list
+deepseek/deepseek-v3.2,DeepSeek V3.2,DeepSeek,163840,2025-12-01,0.504,0.896,0.63,1.12,https://straitly.ai/models/deepseek/deepseek-v3.2,list
 anthropic/claude-opus-4.5,Claude Opus 4.5,Anthropic,200000,2025-11-24,4,20,5,25,https://straitly.ai/models/claude-opus-4.5,official
 moonshotai/kimi-k2-thinking,Kimi K2 Thinking,Moonshot,256000,2025-11-06,0.48,2,0.6,2.5,https://straitly.ai/models/moonshotai/kimi-k2-thinking,list
 openai/gpt-oss-safeguard-20b,gpt-oss-safeguard-20b,OpenAI,131072,2025-10-29,0.056,0.16,,,https://straitly.ai/models/openai/gpt-oss-safeguard-20b,
