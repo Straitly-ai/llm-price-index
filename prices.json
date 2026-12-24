@@ -1,8 +1,8 @@
 {
   "source": "https://straitly.ai/llm-api-price-index",
   "catalog": "https://straitly.ai/api/catalog",
-  "updated_at_utc": "2026-12-23T19:37:09Z",
-  "model_count": 184,
+  "updated_at_utc": "2026-12-24T19:32:44Z",
+  "model_count": 185,
   "models": [
     {
       "key": "anthropic/claude-fable-5.2",
@@ -1397,10 +1397,10 @@
       "lab": "Moonshot",
       "context": 262144,
       "released": "2026-01-27",
-      "straitly_input_per_1m_usd": 0.4,
-      "straitly_output_per_1m_usd": 2,
-      "list_input_per_1m_usd": 0.5,
-      "list_output_per_1m_usd": 2.5,
+      "straitly_input_per_1m_usd": 0.48,
+      "straitly_output_per_1m_usd": 2.4,
+      "list_input_per_1m_usd": 0.6,
+      "list_output_per_1m_usd": 3,
       "url": "https://straitly.ai/models/moonshotai/kimi-k2.5",
       "list_basis": "list"
     },
@@ -1734,9 +1734,9 @@
       "context": 131072,
       "released": "2025-08-05",
       "straitly_input_per_1m_usd": 0.0296,
-      "straitly_output_per_1m_usd": 0.136,
+      "straitly_output_per_1m_usd": 0.1496,
       "list_input_per_1m_usd": 0.037,
-      "list_output_per_1m_usd": 0.17,
+      "list_output_per_1m_usd": 0.187,
       "url": "https://straitly.ai/models/openai/gpt-oss-120b",
       "list_basis": "list"
     },
@@ -1944,7 +1944,7 @@
       "context": 131072,
       "released": "2025-03-12",
       "straitly_input_per_1m_usd": 0.064,
-      "straitly_output_per_1m_usd": 0.36,
+      "straitly_output_per_1m_usd": 0.128,
       "list_input_per_1m_usd": null,
       "list_output_per_1m_usd": null,
       "url": "https://straitly.ai/models/google/gemma-3-27b-it",
@@ -2551,6 +2551,20 @@
       "list_output_per_1m_usd": 10,
       "url": "https://straitly.ai/models/claude-sonnet-5-fast",
       "list_basis": "list"
+    },
+    {
+      "key": "claude-sonnet-5-6",
+      "id": "claude-sonnet-5-6",
+      "name": "Claude Sonnet 5.6",
+      "lab": "Anthropic",
+      "context": 1000000,
+      "released": null,
+      "straitly_input_per_1m_usd": 1.6,
+      "straitly_output_per_1m_usd": 8,
+      "list_input_per_1m_usd": null,
+      "list_output_per_1m_usd": null,
+      "url": "https://straitly.ai/models/claude-sonnet-5-6",
+      "list_basis": ""
     },
     {
       "key": "claude-opus-5-6",
