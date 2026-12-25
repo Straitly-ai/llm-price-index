@@ -1,7 +1,7 @@
 {
   "source": "https://straitly.ai/llm-api-price-index",
   "catalog": "https://straitly.ai/api/catalog",
-  "updated_at_utc": "2026-12-24T19:32:44Z",
+  "updated_at_utc": "2026-12-25T19:20:15Z",
   "model_count": 185,
   "models": [
     {
@@ -1397,10 +1397,10 @@
       "lab": "Moonshot",
       "context": 262144,
       "released": "2026-01-27",
-      "straitly_input_per_1m_usd": 0.48,
-      "straitly_output_per_1m_usd": 2.4,
-      "list_input_per_1m_usd": 0.6,
-      "list_output_per_1m_usd": 3,
+      "straitly_input_per_1m_usd": 0.4,
+      "straitly_output_per_1m_usd": 2,
+      "list_input_per_1m_usd": 0.5,
+      "list_output_per_1m_usd": 2.5,
       "url": "https://straitly.ai/models/moonshotai/kimi-k2.5",
       "list_basis": "list"
     },
@@ -1524,9 +1524,9 @@
       "context": 163840,
       "released": "2025-12-01",
       "straitly_input_per_1m_usd": 0.208,
-      "straitly_output_per_1m_usd": 0.64,
+      "straitly_output_per_1m_usd": 0.304,
       "list_input_per_1m_usd": 0.26,
-      "list_output_per_1m_usd": 0.8,
+      "list_output_per_1m_usd": 0.38,
       "url": "https://straitly.ai/models/deepseek/deepseek-v3.2",
       "list_basis": "list"
     },
@@ -1734,9 +1734,9 @@
       "context": 131072,
       "released": "2025-08-05",
       "straitly_input_per_1m_usd": 0.0296,
-      "straitly_output_per_1m_usd": 0.1496,
+      "straitly_output_per_1m_usd": 0.136,
       "list_input_per_1m_usd": 0.037,
-      "list_output_per_1m_usd": 0.187,
+      "list_output_per_1m_usd": 0.17,
       "url": "https://straitly.ai/models/openai/gpt-oss-120b",
       "list_basis": "list"
     },
