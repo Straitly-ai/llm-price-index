@@ -1,8 +1,8 @@
 {
   "source": "https://straitly.ai/llm-api-price-index",
   "catalog": "https://straitly.ai/api/catalog",
-  "updated_at_utc": "2026-12-25T19:20:15Z",
-  "model_count": 185,
+  "updated_at_utc": "2026-12-26T18:07:45Z",
+  "model_count": 182,
   "models": [
     {
       "key": "anthropic/claude-fable-5.2",
@@ -445,8 +445,8 @@
       "lab": "NVIDIA",
       "context": 1048576,
       "released": "2026-08-11",
-      "straitly_input_per_1m_usd": 0.04,
-      "straitly_output_per_1m_usd": 0.128,
+      "straitly_input_per_1m_usd": 0.02366,
+      "straitly_output_per_1m_usd": 0.09464,
       "list_input_per_1m_usd": null,
       "list_output_per_1m_usd": null,
       "url": "https://straitly.ai/models/nvidia/nemotron-lightning-3.5-30b",
@@ -1447,20 +1447,6 @@
       "list_basis": "list"
     },
     {
-      "key": "google/gemini-3-flash-preview",
-      "id": "google/gemini-3-flash-preview",
-      "name": "Gemini 3 Flash Preview",
-      "lab": "Google",
-      "context": 1048576,
-      "released": "2025-12-17",
-      "straitly_input_per_1m_usd": 0.4,
-      "straitly_output_per_1m_usd": 2.4,
-      "list_input_per_1m_usd": 0.5,
-      "list_output_per_1m_usd": 3,
-      "url": "https://straitly.ai/models/google/gemini-3-flash-preview",
-      "list_basis": "list"
-    },
-    {
       "key": "nvidia/nemotron-3-nano-30b-a3b",
       "id": "nvidia/nemotron-3-nano-30b-a3b",
       "name": "Nemotron 3 Nano 30B A3B",
@@ -1524,9 +1510,9 @@
       "context": 163840,
       "released": "2025-12-01",
       "straitly_input_per_1m_usd": 0.208,
-      "straitly_output_per_1m_usd": 0.304,
+      "straitly_output_per_1m_usd": 0.64,
       "list_input_per_1m_usd": 0.26,
-      "list_output_per_1m_usd": 0.38,
+      "list_output_per_1m_usd": 0.8,
       "url": "https://straitly.ai/models/deepseek/deepseek-v3.2",
       "list_basis": "list"
     },
@@ -1825,20 +1811,6 @@
       "list_basis": "list"
     },
     {
-      "key": "google/gemini-2.5-flash-lite",
-      "id": "google/gemini-2.5-flash-lite",
-      "name": "Gemini 2.5 Flash Lite",
-      "lab": "Google",
-      "context": 1048576,
-      "released": "2025-07-22",
-      "straitly_input_per_1m_usd": 0.08,
-      "straitly_output_per_1m_usd": 0.32,
-      "list_input_per_1m_usd": 0.1,
-      "list_output_per_1m_usd": 0.4,
-      "url": "https://straitly.ai/models/google/gemini-2.5-flash-lite",
-      "list_basis": "official"
-    },
-    {
       "key": "qwen/qwen3-235b-a22b-2507",
       "id": "qwen/qwen3-235b-a22b-2507",
       "name": "Qwen3 235B A22B Instruct 2507",
@@ -1867,20 +1839,6 @@
       "list_basis": "list"
     },
     {
-      "key": "google/gemini-2.5-flash",
-      "id": "google/gemini-2.5-flash",
-      "name": "Gemini 2.5 Flash",
-      "lab": "Google",
-      "context": 1048576,
-      "released": "2025-06-17",
-      "straitly_input_per_1m_usd": 0.2685,
-      "straitly_output_per_1m_usd": 2.2375,
-      "list_input_per_1m_usd": 0.3,
-      "list_output_per_1m_usd": 2.5,
-      "url": "https://straitly.ai/models/google/gemini-2.5-flash",
-      "list_basis": "list"
-    },
-    {
       "key": "gemini-2.5-pro",
       "id": "gemini-2.5-pro",
       "name": "Gemini 2.5 Pro",
@@ -1902,7 +1860,7 @@
       "context": 40960,
       "released": "2025-04-28",
       "straitly_input_per_1m_usd": 0.112,
-      "straitly_output_per_1m_usd": 0.32,
+      "straitly_output_per_1m_usd": 0.456,
       "list_input_per_1m_usd": null,
       "list_output_per_1m_usd": null,
       "url": "https://straitly.ai/models/qwen/qwen3-32b",
