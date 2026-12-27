@@ -2,7 +2,7 @@
 
 Machine-readable LLM token pricing across **182 models**, automatically refreshed daily from [Straitly](https://straitly.ai/llm-api-price-index).
 
-- Updated: `2026-12-26T18:07:45Z`
+- Updated: `2026-12-27T18:29:25Z`
 - JSON feed: [`prices.json`](prices.json) (raw: `https://raw.githubusercontent.com/Straitly-ai/llm-price-index/main/prices.json`)
 - CSV feed: [`prices.csv`](prices.csv)
 - Hugging Face: [Straitly-ai/llm-api-prices](https://huggingface.co/datasets/Straitly-ai/llm-api-prices)
