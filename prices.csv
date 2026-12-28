@@ -114,7 +114,7 @@ minimax/minimax-m2,MiniMax M2,MiniMax,204800,2025-10-23,0.24,0.96,0.255,1.02,htt
 anthropic/claude-haiku-4.5,Claude Haiku 4.5,Anthropic,200000,2025-10-15,0.8,4,1,5,https://straitly.ai/models/claude-haiku-4.5,official
 z-ai/glm-4.6,GLM-4.6,Z.ai,202752,2025-09-30,0.48,1.76,0.6,2.2,https://straitly.ai/models/z-ai/glm-4.6,list
 anthropic/claude-sonnet-4.5,Claude Sonnet 4.5,Anthropic,200000,2025-09-29,2.4,12,,,https://straitly.ai/models/claude-sonnet-4.5,
-qwen/qwen3-vl-235b-a22b-instruct,Qwen3 VL 235B A22B,Qwen,262144,2025-09-23,0.16,0.704,0.2,0.88,https://straitly.ai/models/qwen/qwen3-vl-235b-a22b-instruct,list
+qwen/qwen3-vl-235b-a22b-instruct,Qwen3 VL 235B A22B,Qwen,262144,2025-09-23,0.168,1.52,0.21,1.9,https://straitly.ai/models/qwen/qwen3-vl-235b-a22b-instruct,list
 qwen/qwen3-next-80b-a3b-instruct,Qwen3 Next 80B A3B,Qwen,262144,2025-09-11,0.08,0.88,0.1,1.1,https://straitly.ai/models/qwen/qwen3-next-80b-a3b-instruct,list
 moonshotai/kimi-k2-0905,Kimi K2 0905,Moonshot,262144,2025-09-04,0.48,2,,,https://straitly.ai/models/moonshotai/kimi-k2-0905,
 deepseek/deepseek-v3-1,DeepSeek V3.1,DeepSeek,163840,2025-08-21,0.2,0.76,0.25,0.95,https://straitly.ai/models/deepseek/deepseek-v3-1,list
